@@ -52,6 +52,10 @@ header,
 .login i {
   color: gray;
 }
+.login i:hover{
+  color: dodgerblue;
+  cursor: pointer;
+}
 .profile {
   display: flex;
   flex-direction: column;
@@ -62,12 +66,13 @@ header,
 .profile img {
   height: 100px;
   aspect-ratio: 1/1;
+  cursor: pointer;
 }
 .profile p {
   color: gray;
   text-align: center;
 }
-.Acc .login{
+.Acc .login {
   margin-top: 10px;
 }
 .reminder {
@@ -85,12 +90,13 @@ header,
   align-items: center;
   padding: 10px;
   border-radius: 10px;
+  cursor: pointer;
   background-color: rgba(255, 255, 255, 0.2); /* lighter and more transparent */
   backdrop-filter: blur(12px) saturate(180%);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* softer shadow */
   border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
 }
-.icon{
+.icon {
   height: 40px;
   aspect-ratio: 1/1;
   display: flex;
@@ -103,22 +109,20 @@ header,
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* softer shadow */
   border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
 }
-.message p{
+.message p {
   color: gray;
 }
 /* nav bar */
 
-ul {
-  display: none;
-  
-}
-nav{
+nav {
   display: flex;
   flex-direction: column;
-  
+  height: 100%;
+  width: 100%;
+  gap: 3rem;
 }
 nav ul {
-  display: flex;
+  display: none;
   flex-direction: column;
   gap: 18px;
   padding: 0;
@@ -146,16 +150,9 @@ nav ul li i {
 /* Hover effect */
 nav ul li:hover {
   background: white;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   transform: translateX(4px);
 }
-
-.logo img{
-  height: 70px;
-  aspect-ratio: 1/1;
- 
-}
-
 
 .menu {
   /* background-color: aqua; */
@@ -294,6 +291,7 @@ section h2 {
   gap: 10%;
   padding: 20px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
 }
 .course .level {
   height: 50px;
@@ -339,8 +337,14 @@ span:hover,
   .menu {
     display: none;
   }
-  ul {
+  nav{
+    padding: 10px;
+  }
+  nav ul {
     display: block;
+  }
+  .logo img {
+    height: 80px;
   }
   header {
     height: 100%;
@@ -355,10 +359,11 @@ span:hover,
     height: 100%;
     /* background-color: aqua; */
   }
-  .courses{
+  .courses {
     grid-template-columns: repeat(3, 1fr);
   }
-  .page{
+  .page {
     margin: 0;
   }
+  
 }

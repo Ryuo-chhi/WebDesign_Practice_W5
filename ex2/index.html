@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .grid-container{
+        height: 100vh;
+        background-color: lightgray;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 20px;
+        padding: 10px;
+      }
+      .card{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1.5fr auto auto 40px;
+        gap: 10px;
+        padding: 10px;
+        background-color: white;
+        border-radius: 10px;
+      }
+      
+      .rect{
+        background-color: gray;
+      }
+      button{
+        background-color: grey;
+        color: white;
+        border-radius: 30px;
+        border: solid gray;
+      }
+      .a{
+        grid-column: 1/span 2;
+      }
+      .b{
+        grid-row: 2;
+        grid-column: 2/span 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="card a">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card b">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+      <div class="card">
+        <div class="rect"></div>
+        <h2>Card Title</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+          illum officia vitae cum tempora provident beatae ipsum consequatur
+          ducimus temporibus delectus quis necessitatibus quidem voluptas porro
+          labore sed, molestiae impedit.
+        </p>
+        <button>Action</button>
+      </div>
+    </div>
+  </body>
+</html>

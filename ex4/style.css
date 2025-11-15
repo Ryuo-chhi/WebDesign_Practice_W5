@@ -1,0 +1,364 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+}
+body {
+  background-color: rgb(234, 230, 230);
+}
+.homePage {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+img,
+.menu {
+  height: 50px;
+  aspect-ratio: 1/1;
+}
+header {
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header,
+.Acc {
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.2); /* lighter and more transparent */
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* softer shadow */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+}
+.Acc {
+  display: none;
+  right: 0;
+  top: 0;
+  width: 20%;
+}
+.Acc .group-course {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 10px;
+  padding: 10px;
+}
+.Acc .course h3,
+.Acc .course p {
+  color: black;
+}
+.login i {
+  color: gray;
+}
+.profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.profile img {
+  height: 100px;
+  aspect-ratio: 1/1;
+}
+.profile p {
+  color: gray;
+  text-align: center;
+}
+.Acc .login{
+  margin-top: 10px;
+}
+.reminder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+.message {
+  width: 100%;
+  display: flex;
+  background-color: white;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.2); /* lighter and more transparent */
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* softer shadow */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+}
+.icon{
+  height: 40px;
+  aspect-ratio: 1/1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin-right: 5px;
+  background-color: rgba(0, 100, 249, 0.3); /* lighter and more transparent */
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* softer shadow */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+}
+.message p{
+  color: gray;
+}
+/* nav bar */
+
+ul {
+  display: none;
+  
+}
+nav{
+  display: flex;
+  flex-direction: column;
+  
+}
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  width: 100%;
+  font-size: 17px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Icons */
+nav ul li i {
+  font-size: 18px;
+}
+
+/* Hover effect */
+nav ul li:hover {
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transform: translateX(4px);
+}
+
+.logo img{
+  height: 70px;
+  aspect-ratio: 1/1;
+ 
+}
+
+
+.menu {
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: rgba(255, 192, 203, 0.6);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  gap: 10%;
+}
+.page {
+  margin-top: 60px;
+  padding-left: 10px;
+  color: black;
+}
+h2 {
+  margin-bottom: 10px;
+  color: rgb(255, 0, 89);
+}
+.banner img {
+  height: 12em;
+  aspect-ratio: 1/1;
+}
+.latest-result,
+.timeSpend {
+  background-color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+i {
+  position: relative;
+  top: 3px;
+}
+
+.unit {
+  margin: 5px 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.lesson span,
+.day span {
+  color: gray;
+}
+
+.daily {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.day {
+  width: 10%;
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.timeSpend .progress-bar {
+  width: 15px; /* adjust size */
+  height: 100px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.timeSpend .progress {
+  width: 100%; /* the blue part (progress) */
+  height: 60%;
+}
+.latest-result .progress-bar {
+  width: 200px;
+  height: 10px;
+}
+.latest-result .progress {
+  width: 70%; /* the blue part (progress) */
+  height: 100%;
+}
+.progress-bar {
+  background: #e6e6ef; /* light grey */
+  border-radius: 20px;
+  overflow: hidden;
+}
+.progress {
+  background: #4c78ff; /* blue color */
+  border-radius: 20px;
+}
+.status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.status span {
+  color: red;
+}
+
+section {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+section h2 {
+  color: black;
+}
+.courses {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.course {
+  background-color: #063970;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+.course .level {
+  height: 50px;
+  aspect-ratio: 1/1;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.class p:first-of-type {
+  color: lightgray;
+  margin-bottom: 5px;
+}
+.class p {
+  color: white;
+}
+
+.login {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+span:hover,
+.menu:hover {
+  color: dodgerblue;
+  cursor: pointer;
+}
+@media (min-width: 601px) {
+  main {
+    margin: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .homePage {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .menu {
+    display: none;
+  }
+  ul {
+    display: block;
+  }
+  header {
+    height: 100%;
+    width: 20%;
+  }
+  main {
+    grid-column: 2 / span 3;
+  }
+  .Acc {
+    display: block;
+    grid-column: 5;
+    height: 100%;
+    /* background-color: aqua; */
+  }
+  .courses{
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .page{
+    margin: 0;
+  }
+}
